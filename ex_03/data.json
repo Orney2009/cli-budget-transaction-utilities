@@ -1,0 +1,28 @@
+{
+  "transactions" : [
+    {
+      "value" : -42,
+      "category" : "transport"
+    },
+    {
+      "value" : 1234,
+      "category" : "salary"
+    },
+    {
+      "value" : -52,
+      "category" : "transport"
+    },
+    {
+      "value" : -1,
+      "category" : "transport"
+    },
+    {
+      "value" : 442,
+      "category" : "salary"
+    },
+    {
+      "value" : -42,
+      "category" : "entertainment"
+    }
+  ]
+}
