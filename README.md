@@ -1,4 +1,4 @@
-# Project 2 — CLI Budget / Transaction Utilities
+# CLI Budget / Transaction Utilities
 
 Small Python project showing incremental exercises for a budget/transaction utility.
 Each exercise (ex_01 .. ex_05) is a step: from a function that prints transactions to a CLI wallet
